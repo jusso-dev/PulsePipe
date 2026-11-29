@@ -34,7 +34,7 @@
     "@types/node": "^22.14.0",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
-    "autocannon": "^8.0.0",
+    "autocannon": "^9.0.0",
     "eslint": "^9.24.0",
     "eslint-config-next": "^15.5.18",
     "postcss": "^8.5.3",
