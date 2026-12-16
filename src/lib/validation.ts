@@ -4,7 +4,7 @@ export const eventIngestSchema = z.object({
   event: z.string().min(1).max(160).regex(/^[a-zA-Z0-9_.:-]+$/),
   userId: z.string().max(200).optional(),
   timestamp: z.string().datetime().optional(),
-  properties: z.record(z.unknown()).default({})
+  properties: z.record(z.string(), z.unknown()).default({})
 });
 
 export const workspaceSchema = z.object({
